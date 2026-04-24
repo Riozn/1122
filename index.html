@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>🎂 ¡Feliz Cumpleaños Fernanda! 🎉</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;600;700&family=Pacifico&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="locked">
+
+    <!-- Stars Background -->
+    <div class="stars" id="stars"></div>
+    <div id="glowParticles"></div>
+
+    <!-- ========== ENVELOPE OVERLAY ========== -->
+    <div class="envelope-overlay" id="envelopeOverlay" onclick="openCard()">
+        <div class="envelope">
+            <div class="envelope-body"></div>
+            <div class="envelope-flap"></div>
+            <div class="envelope-icon">🎁</div>
+        </div>
+        <div class="love-text">
+            <h2 id="loveText">Te quiero Fernanda</h2>
+            <span class="heart-decoration">💖✨💖</span>
+        </div>
+        <span class="click-hint">🎉 Toca para abrir tu sorpresa 🎉</span>
+    </div>
+
+    <!-- ========== SECTION 1: HERO ========== -->
+    <section class="section hero-section" id="heroSection">
+        <div class="cake-3d reveal">
+            <div class="candle-row">
+                <div class="candle">
+                    <div class="flame"></div>
+                </div>
+                <div class="candle">
+                    <div class="flame"></div>
+                </div>
+                <div class="candle">
+                    <div class="flame"></div>
+                </div>
+                <div class="candle">
+                    <div class="flame"></div>
+                </div>
+                <div class="candle">
+                    <div class="flame"></div>
+                </div>
+            </div>
+            <div class="cake-top"></div>
+            <div class="cake-bottom"></div>
+        </div>
+        <h1 class="hero-title reveal reveal-delay-1">¡Feliz Cumpleaños!</h1>
+        <p class="hero-sub reveal reveal-delay-2">🎂 Un día especial para una persona especial 🎂</p>
+
+        <div class="scroll-indicator">
+            <span>Desliza hacia abajo</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- ========== SECTION 2: MESSAGE ========== -->
+    <section class="section message-section" id="messageSection">
+        <div class="glass-card" id="messageCard">
+            <h2 class="card-title">Para ti, Fernanda ✨</h2>
+            <p class="card-text">
+                Hoy es un día para celebrar la
+                <span class="hl hl-gold">persona increíble</span> que eres
+                y todo lo maravilloso que traes al mundo. 🌟
+                <br><br>
+                Que este nuevo año de vida esté lleno de
+                <span class="hl hl-pink">momentos mágicos</span>,
+                <span class="hl hl-blue">sueños cumplidos</span> y
+                <span class="hl hl-green">sonrisas infinitas</span>.
+                <br><br>
+                Mereces todo lo bonito que la vida tiene para ofrecer.
+                Nunca dejes de brillar con esa
+                <span class="hl hl-gold">luz única</span>
+                que te hace tan especial. ✨
+            </p>
+        </div>
+    </section>
+
+    <!-- ========== SECTION 3: WISHES + 3D HEART ========== -->
+    <section class="section wishes-section" id="wishesSection">
+        <div class="heart-3d-wrapper reveal">
+            <div class="heart-3d">
+                <div class="h-face">
+                    <svg viewBox="0 0 100 100">
+                        <defs>
+                            <linearGradient id="hg1" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#ff4081" />
+                                <stop offset="50%" style="stop-color:#ff6b9d" />
+                                <stop offset="100%" style="stop-color:#ff1744" />
+                            </linearGradient>
+                        </defs>
+                        <path
+                            d="M50 88C25 65 0 45 0 28 0 10 15 0 28 0c10 0 18 6 22 14 4-8 12-14 22-14 13 0 28 10 28 28 0 17-25 37-50 60z"
+                            fill="url(#hg1)" />
+                    </svg>
+                </div>
+                <div class="h-face">
+                    <svg viewBox="0 0 100 100">
+                        <defs>
+                            <linearGradient id="hg2" x1="100%" y1="0%" x2="0%" y2="100%">
+                                <stop offset="0%" style="stop-color:#ff1744" />
+                                <stop offset="50%" style="stop-color:#e91e63" />
+                                <stop offset="100%" style="stop-color:#ff4081" />
+                            </linearGradient>
+                        </defs>
+                        <path
+                            d="M50 88C25 65 0 45 0 28 0 10 15 0 28 0c10 0 18 6 22 14 4-8 12-14 22-14 13 0 28 10 28 28 0 17-25 37-50 60z"
+                            fill="url(#hg2)" />
+                    </svg>
+                </div>
+                <div class="h-face">
+                    <svg viewBox="0 0 100 100">
+                        <path
+                            d="M50 88C25 65 0 45 0 28 0 10 15 0 28 0c10 0 18 6 22 14 4-8 12-14 22-14 13 0 28 10 28 28 0 17-25 37-50 60z"
+                            fill="#ff6b9d" />
+                    </svg>
+                </div>
+            </div>
+        </div>
+
+        <h2 class="wishes-title reveal reveal-delay-1">Mis deseos para ti</h2>
+        <ul class="wish-list">
+            <li class="wish-item" data-wish><span class="wish-icon">⭐</span> Que cada día te traiga una nueva razón para
+                sonreír</li>
+            <li class="wish-item" data-wish><span class="wish-icon">🌈</span> Que tus sueños se hagan realidad uno a uno
+            </li>
+            <li class="wish-item" data-wish><span class="wish-icon">💪</span> Que tengas la fuerza para superar
+                cualquier obstáculo</li>
+            <li class="wish-item" data-wish><span class="wish-icon">🌸</span> Que el amor te rodee siempre a donde vayas
+            </li>
+            <li class="wish-item" data-wish><span class="wish-icon">🎵</span> Que la vida nunca deje de sorprenderte
+            </li>
+        </ul>
+    </section>
+
+    <!-- ========== SECTION 4: FINAL ========== -->
+    <section class="section final-section" id="finalSection">
+        <div class="final-heart reveal">❤️</div>
+        <h2 class="final-text reveal reveal-delay-1">Te quiero mucho,<br>Fernanda</h2>
+        <p class="final-sub reveal reveal-delay-2">Hoy y siempre 💕</p>
+        <div class="final-emojis reveal reveal-delay-3">🎂🎉🎈🎁🎊</div>
+    </section>
+
+    <!-- Float & Confetti Containers -->
+    <div class="float-container" id="floatContainer"></div>
+    <div class="confetti-container" id="confettiContainer"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
